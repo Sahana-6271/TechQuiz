@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechQuiz - Technical Quiz Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>TechQuiz</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#subjects">Subjects</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="hero">
+        <h1>Test Your Technical Knowledge</h1>
+        <p>Practice programming and computer science concepts with TechQuiz.</p>
+        <button onclick="showSubjects()">Explore Quizzes</button>
+    </section>
+
+    <section id="subjects" class="subjects">
+        <h2>Choose Your Subject</h2>
+
+        <div class="subject-container">
+
+            <div class="subject-card">
+                <div class="icon">💻</div>
+                <h3>Java</h3>
+                <p>Practice Java programming concepts.</p>
+                <button onclick="startQuiz('Java')">Start Quiz</button>
+            </div>
+
+            <div class="subject-card">
+                <div class="icon">⚙️</div>
+                <h3>Python</h3>
+                <p>Test your Python programming skills.</p>
+                <button onclick="startQuiz('Python')">Start Quiz</button>
+            </div>
+
+            <div class="subject-card">
+                <div class="icon">🗄️</div>
+                <h3>DBMS</h3>
+                <p>Explore database management concepts.</p>
+                <button onclick="startQuiz('DBMS')">Start Quiz</button>
+            </div>
+
+            <div class="subject-card">
+                <div class="icon">🧠</div>
+                <h3>Data Structures</h3>
+                <p>Practice arrays, stacks and algorithms.</p>
+                <button onclick="startQuiz('DSA')">Start Quiz</button>
+            </div>
+
+            <div class="subject-card">
+                <div class="icon">🌐</div>
+                <h3>Computer Networks</h3>
+                <p>Test your networking knowledge.</p>
+                <button onclick="startQuiz('CN')">Start Quiz</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="quiz-section" class="quiz-section">
+        <div class="quiz-box">
+            <div class="quiz-header">
+                <h2 id="quiz-title">Java Quiz</h2>
+                <span id="question-count"></span>
+            </div>
+
+            <div class="progress">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h3 id="question"></h3>
+
+            <div id="options"></div>
+
+            <button id="next-btn" onclick="nextQuestion()">Next</button>
+        </div>
+    </section>
+
+    <section id="result-section" class="result-section">
+        <div class="result-box">
+            <h1>Quiz Completed!</h1>
+            <div class="result-icon">🏆</div>
+            <h2 id="final-score"></h2>
+            <p id="final-percentage"></p>
+            <button onclick="backToHome()">Back to Home</button>
+            <button onclick="reviewAnswers()">Review Answers</button>
+        </div>
+    </section>
+
+    <section id="review-section" class="review-section">
+        <h2>Answer Review</h2>
+        <div id="review-content"></div>
+        <button onclick="backToHome()">Back to Home</button>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 TechQuiz | Technical Assessment Platform</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
